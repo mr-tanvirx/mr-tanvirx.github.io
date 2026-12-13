@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanvir Ahamed Tonmoy</title>
+  <meta name="description" content="Personal website of Tanvir Ahamed Tonmoy — Civil Engineering (BUET) researcher in seismic monitoring, IoT instrumentation and data analytics. Publications, projects, news and CV." />
+  <meta name="author" content="Tanvir Ahamed Tonmoy" />
+  <link rel="icon" type="image/jpeg" href="assets/photo.jpg" />
+
+  <!-- Open Graph (social sharing) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tanvir Ahamed Tonmoy" />
+  <meta property="og:description" content="Civil Engineering (BUET) researcher — seismic monitoring, IoT instrumentation, Python platform development." />
+  <meta property="og:image" content="assets/photo.jpg" />
+
+  <!-- Structured data for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tanvir Ahamed Tonmoy",
+    "url": "https://mr-tanvirx.github.io/",
+    "sameAs": [
+      "https://github.com/mr-tanvirx/",
+      "https://www.linkedin.com/in/mrtanvirx/",
+      "https://www.researchgate.net/profile/Tanvir-Ahamed-Tonmoy"
+    ],
+    "jobTitle": "Research Assistant — BUET Low-Cost Seismic Network",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Bangladesh University of Engineering and Technology" }
+  }
+  </script>
+
+  <style>
+    :root{
+      --primary:#2563eb; --primary-dark:#1d4ed8; --primary-soft:#dbeafe;
+      --ink:#0f172a; --muted:#64748b; --bg:#f8fafc; --card:#ffffff; --line:#e2e8f0;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+    .container{max-width:1080px;margin:0 auto;padding:0 20px}
+    a{color:var(--primary)}
+    img{max-width:100%;height:auto}
+
+    /* ---------- Navbar ---------- */
+    .navbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+    .navbar .container{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
+    .nav-links{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+    .nav-links a{display:block;padding:8px 12px;border-radius:8px;color:var(--muted);text-decoration:none;font-size:.95rem}
+    .nav-links a:hover,.nav-links a.active{color:var(--primary);background:var(--primary-soft)}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:1.2rem;cursor:pointer;color:var(--ink)}
+    @media (max-width:760px){
+      .menu-btn{display:block}
+      .nav-links{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:10px 20px}
+      .nav-links.open{display:flex}
+    }
+
+    /* ---------- Hero ---------- */
+    .hero{background:linear-gradient(180deg,#eff6ff 0%,var(--bg) 100%);padding:64px 0 48px}
+    .hero .container{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
+    @media (max-width:760px){.hero .container{grid-template-columns:1fr;text-align:center}.hero .tags{justify-content:center}}
+    .photo-card{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(2,32,71,.12);padding:14px}
+    .photo-card img{border-radius:10px;display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+    .hero h1{font-size:clamp(2rem,5vw,2.8rem);line-height:1.15;margin:0 0 14px;font-weight:800}
+    .hero h1 .name{color:var(--primary)}
+    .lead{color:var(--muted);font-size:1.05rem;margin:0 0 18px}
+    .lead strong{color:var(--ink)}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+    .tag{background:var(--primary-soft);color:#1e40af;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:600}
+    .btn-row{display:flex;gap:12px;flex-wrap:wrap}
+    @media (max-width:760px){.btn-row{justify-content:center}}
+    .btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:10px 20px;font-weight:600;text-decoration:none;font-size:.95rem}
+    .btn-primary{background:var(--primary);color:#fff}
+    .btn-primary:hover{background:var(--primary-dark)}
+    .btn-outline{border:1px solid var(--primary);color:var(--primary);background:transparent}
+    .btn-outline:hover{background:var(--primary-soft)}
+
+    /* ---------- Sections ---------- */
+    section{padding:56px 0;scroll-margin-top:70px}
+    .section-title{text-align:center;font-size:1.9rem;font-weight:800;margin:0 0 8px}
+    .section-title::after{content:"";display:block;width:72px;height:3px;background:var(--primary);border-radius:2px;margin:14px auto 0}
+    .section-sub{text-align:center;color:var(--muted);margin:0 auto 36px;max-width:640px}
+    .grid{display:grid;gap:20px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    @media (max-width:900px){.grid-3{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 1px 3px rgba(15,23,42,.06)}
+    .card h3{margin:0 0 8px;font-size:1.05rem}
+    .card p{margin:0;color:var(--muted);font-size:.95rem}
+    .chip{display:inline-block;background:var(--primary-soft);color:#1e40af;border-radius:999px;padding:2px 10px;font-size:.75rem;font-weight:600;margin-bottom:10px}
+    .date{color:var(--muted);font-size:.8rem}
+
+    /* News cards */
+    .news-item{border-left:4px solid var(--primary)}
+    .news-item .title{font-weight:700;color:var(--ink);font-size:1rem;margin:2px 0 6px}
+
+    /* Contact */
+    .contact-box{text-align:center}
+    .contact-box .btn{margin:6px}
+
+    /* Footer */
+    footer{background:#0f172a;color:#cbd5e1;padding:28px 0;text-align:center;font-size:.9rem}
+    footer a{color:#93c5fd}
+    footer .small{color:#94a3b8;font-size:.8rem;margin-top:6px}
+  </style>
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="#home">Tanvir Ahamed Tonmoy</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="cv.pdf">CV</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============ HERO / HOME ============ -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="photo-card">
+        <img src="assets/photo.jpg" alt="Portrait of Tanvir Ahamed Tonmoy" />
+      </div>
+      <div>
+        <h1>Hi, I'm <span class="name">Tanvir Ahamed Tonmoy</span></h1>
+        <p class="lead">
+          Civil Engineering graduate from <strong>BUET</strong> (Geotechnical major) and Research Assistant managing the
+          <strong>BUET Low-Cost Seismic Network (BLCSN)</strong>. Specializes in <strong>IoT seismic instrumentation</strong>,
+          <strong>time-series signal processing</strong>, and <strong>Python platform development</strong>.
+          Published in a Q1 journal on machine learning applications. Seeking a PhD position in Civil Engineering.
+        </p>
+        <div class="tags">
+          <span class="tag">Seismic Monitoring</span>
+          <span class="tag">IoT &amp; Raspberry Pi</span>
+          <span class="tag">Python / Flask</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Geotechnical Engineering</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="cv.pdf" download>📄 Download CV</a>
+          <a class="btn btn-outline" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROFILE ============ -->
+  <section id="profile">
+    <div class="container">
+      <h2 class="section-title">Profile</h2>
+      <p class="section-sub">Education, experience and skills.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <span class="chip">Education</span>
+          <h3>B.Sc. in Civil Engineering — BUET (2025)</h3>
+          <p>Geotechnical major, Environment minor. CGPA 3.14/4.00. Undergraduate thesis: numerical simulation of group-pile bearing capacity (PLAXIS 3D FEM). HSC 2019, GPA 5.00 — Notre Dame College.</p>
+        </div>
+        <div class="card">
+          <span class="chip">Experience</span>
+          <h3>Research Assistant — BLCSN, BUET (Feb 2026–Present)</h3>
+          <p>Manages nationwide low-cost seismic stations: 100 Hz data acquisition, AWS S3 synchronization, SMS-based earthquake early warning (STA/LTA), device telemetry and the BLCSN Python platform. Project PI: Dr. Tahmeed Malik Al-Hussaini.</p>
+        </div>
+        <div class="card">
+          <span class="chip">Skills</span>
+          <h3>Technical toolkit</h3>
+          <p>Python (Pandas, NumPy, Scikit-learn, Flask, Gradio), AWS S3, MATLAB, LaTeX; IoT instrumentation (Raspberry Pi, MEMS sensors); ML fine-tuning &amp; hyperparameter optimization; PLAXIS 3D, ETABS, CSI Detail, ArcGIS.</p>
+        </div>
+        <div class="card">
+          <span class="chip">Extras</span>
+          <h3>Teaching, leadership &amp; awards</h3>
+          <p>Chemistry instructor at <a href="https://udvash.com/AboutUs" target="_blank" rel="noopener">UDV ASH</a> (2019–present); Assistant Treasurer, <a href="https://ascesc.ce.buet.ac.bd/" target="_blank" rel="noopener">ASCE BUET Student Chapter</a> (co-edited the annual magazine — <a href="https://canva.link/wrtspqq2iqldx0y" target="_blank" rel="noopener">Canva portfolio</a>); Deputy Vice President, BIDC. 1st position, Mechanics Maestro at <a href="https://ce.buet.ac.bd/cesa/" target="_blank" rel="noopener">CEISMIC Fest</a>, CESA BUET (2023) [<a href="https://drive.google.com/file/d/168rnlbJHsa7wJPFLPod-5nPWACS9KjkD/view?usp=sharing" target="_blank" rel="noopener">Drive file</a>]. English: IELTS 7.5.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">A selection of things I have built.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <span class="chip">Web Platform</span>
+          <h3><a href="https://blcsn.org" target="_blank" rel="noopener">BLCSN — Earthquake Monitoring Platform</a></h3>
+          <p>Platform for the BUET Low-Cost Seismic Network: earthquake catalogue, station network map, device telemetry and news. Maintains end-to-end reliability across nationwide stations. <a href="https://github.com/mr-tanvirx/Earthquake-Data-Processor-Master-App" target="_blank" rel="noopener">Source code on GitHub</a>.</p>
+        </div>
+        <div class="card">
+          <span class="chip">Early Warning</span>
+          <h3>Seismic Early Warning System</h3>
+          <p>Early-warning framework using BLCSN stations: P-wave identification with the STA/LTA algorithm delivers SMS alerts directly to subscribers' mobile phones.</p>
+        </div>
+        <div class="card">
+          <span class="chip">IoT Instrumentation</span>
+          <h3>Low-Cost Accelerometer (BLCA)</h3>
+          <p>Locally designed, low-cost accelerometer built from Raspberry Pi and MEMS sensors for real-time seismic capture (<a href="https://rise.buet.ac.bd/##/" target="_blank" rel="noopener">RISE-BUET</a> funded project), with bi-directional converters to miniSEED.</p>
+        </div>
+        <div class="card">
+          <span class="chip">Geotechnical FEM</span>
+          <h3>Group Pile Bearing Capacity — PLAXIS 3D</h3>
+          <p>Undergraduate thesis: 3D finite-element simulation of soil–structure interaction for a 3×3 group-pile array, validated against theoretical calculations.</p>
+        </div>
+        <div class="card">
+          <span class="chip">Freelance</span>
+          <h3><a href="https://www.fiverr.com/mr_tanvirx" target="_blank" rel="noopener">AI Consultant &amp; Prompt Engineer — Fiverr</a></h3>
+          <p>Perfect 5.0/5.0 rating from verified client reviews; generative-AI solutions and workflow automation for 42+ international clients.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section id="publications">
+    <div class="container">
+      <h2 class="section-title">Publications</h2>
+      <p class="section-sub">Journal articles and conference papers.</p>
+      <div class="grid grid-2">
+        <div class="card news-item">
+          <span class="chip">Journal · Q1 · IF 6.7</span>
+          <p class="title"><a href="https://doi.org/10.1016/j.jwpe.2025.106941" target="_blank" rel="noopener">Transforming PFAS Management: A Critical Review of Machine Learning Applications for Enhanced Monitoring and Treatment</a></p>
+          <p>Journal of Water Process Engineering (Elsevier), Feb 2025. DOI: 10.1016/j.jwpe.2025.106941</p>
+        </div>
+        <div class="card news-item">
+          <span class="chip">Conference</span>
+          <p class="title">Inter-Departmental Research Collaboration: Road to Development, Design and Manufacturing of BUET Low-Cost Smart Geo-Seismic Instrumentations</p>
+          <p>Accepted for presentation at the International Conference on Civil Engineering (ICCE 2026), BUET.</p>
+        </div>
+        <div class="card news-item">
+          <span class="chip">Conference</span>
+          <p class="title"><a href="https://www.researchgate.net/publication/387111492_TEMPORAL_AND_SPATIAL_VARIATION_OF_PARTICULATE_MATTER_PM_25_ACROSS_BANGLADESH" target="_blank" rel="noopener">Temporal and Spatial Variation of PM2.5 Across Bangladesh</a></p>
+          <p>Presented at the 7th International Conference on Advances in Civil Engineering (ICACE-2024), CUET.</p>
+        </div>
+        <div class="card news-item">
+          <span class="chip">Thesis</span>
+          <p class="title"><a href="https://doi.org/10.13140/RG.2.2.31812.28803" target="_blank" rel="noopener">Numerical Simulation of Bearing Capacity of Group Piles using Plaxis 3D</a></p>
+          <p>B.Sc. thesis, Department of Civil Engineering, BUET — 3D FEM soil–structure interaction study.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWS ============ -->
+  <section id="news">
+    <div class="container">
+      <h2 class="section-title">News</h2>
+      <p class="section-sub">Recent updates and milestones.</p>
+      <div class="grid grid-2">
+        <div class="card news-item">
+          <span class="date">December 2026</span>
+          <p class="title">Personal website launched</p>
+          <p>Published this portfolio on GitHub Pages at <a href="https://mr-tanvirx.github.io/">mr-tanvirx.github.io</a>.</p>
+        </div>
+        <div class="card news-item">
+          <span class="date">2026</span>
+          <p class="title">Conference paper accepted at ICCE 2026</p>
+          <p>Accepted for presentation at the International Conference on Civil Engineering, BUET.</p>
+        </div>
+        <div class="card news-item">
+          <span class="date">February 2025</span>
+          <p class="title">Q1 journal article published</p>
+          <p>"Transforming PFAS Management…" published in Journal of Water Process Engineering (Elsevier, IF 6.7).</p>
+        </div>
+        <div class="card news-item">
+          <span class="date">2024</span>
+          <p class="title">ICACE-2024 presentation</p>
+          <p>Presented "Temporal and Spatial Variation of PM2.5 Across Bangladesh" at CUET.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="container contact-box">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="section-sub">Open to PhD opportunities, research collaboration and web development work.</p>
+      <a class="btn btn-primary" href="mailto:tanvirahamedtonmoy5@gmail.com">✉️ Email</a>
+      <a class="btn btn-outline" href="https://github.com/mr-tanvirx/" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/mrtanvirx/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-outline" href="https://www.researchgate.net/profile/Tanvir-Ahamed-Tonmoy" target="_blank" rel="noopener">ResearchGate</a>
+      <a class="btn btn-outline" href="tel:+8801914880516">📞 +880 1914 880516</a>
+      <p class="section-sub" style="margin-top:22px;font-size:.85rem">References: <a href="mailto:tahmeed@ce.buet.ac.bd">Dr. Tahmeed Malik Al-Hussaini</a> · <a href="mailto:mdzunaid@eee.buet.ac.bd">Dr. Md Zunaid Baten</a> · <a href="mailto:ehoq@ce.buet.ac.bd">Dr. Eqramul Hoque</a></p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div>&copy; 2026 Tanvir Ahamed Tonmoy. All rights reserved.</div>
+      <div class="small">Maintained by <a href="https://github.com/mr-tanvirx/" target="_blank" rel="noopener">Tanvir Ahamed Tonmoy</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('menuBtn');
+    const links = document.getElementById('navLinks');
+    btn.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+    // Highlight nav link of the section currently in view
+    const sections = [...document.querySelectorAll('section[id]')];
+    const navAs = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          navAs.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(s => obs.observe(s));
+  </script>
+</body>
+</html>
