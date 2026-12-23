@@ -1,0 +1,6 @@
+http_server_log.txt
+server_log.txt
+migrate_log.txt
+.venv/
+__pycache__/
+*.pyc
