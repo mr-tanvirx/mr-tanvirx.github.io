@@ -85,6 +85,7 @@
     .grid{display:grid;gap:20px}
     .grid-3{grid-template-columns:repeat(3,1fr)}
     .grid-2{grid-template-columns:repeat(2,1fr)}
+    .grid-1{grid-template-columns:1fr}
     @media (max-width:900px){.grid-3{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
     .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 1px 3px rgba(15,23,42,.06)}
     .card h3{margin:0 0 8px;font-size:1.05rem}
@@ -174,7 +175,7 @@
     <div class="container">
       <h2 class="section-title">Profile</h2>
       <p class="section-sub">Current position and education.</p>
-      <div class="grid grid-2">
+      <div class="grid grid-1">
         <div class="card">
           <span class="chip">Education</span>
           <h3>B.Sc. in Civil Engineering — BUET (2025)</h3>
